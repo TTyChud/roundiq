@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+
+# Licensed GRID feeds, extracts and model artifacts
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.csv
+*.parquet
+*.sqlite
+*.duckdb
+*.cbm
+catboost_info/
+roundiq-ml/

@@ -1,0 +1,77 @@
+.scouting { padding: 30px 0; display: grid; gap: 18px }
+.event-heading, .review-nav, .lineups h3, .lineups > div > div, .forecast-box { display: flex; align-items: center; justify-content: space-between; gap: 10px }
+.event-heading a, .review-nav a { color: var(--muted); text-decoration: none; font-size: 13px }
+.event-heading a:hover, .review-nav a:hover, .highlight, .forecast-box b { color: var(--lime) }
+.filters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 4px }
+.filters label { display: grid; gap: 7px; text-transform: uppercase; font-weight: 600; letter-spacing: 1.4px; color: var(--muted); font-size: 11px }
+select { font: 550 14px 'Inter Variable', sans-serif; background: #171c23; color: #eff3fa; border: 1px solid #30363f; border-radius: 8px; padding: 11px 14px; cursor: pointer }
+select:hover { border-color: var(--muted) }
+.scout-panels { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px }
+.profile, .bars { padding: 20px 22px; display: grid; gap: 14px }
+.profile { background: radial-gradient(circle at 0 0, #b7fa6812, transparent 45%) }
+.profile p, .bars p, .evidence p { font-size: 13px }
+.stats { display: grid; grid-template-columns: 1.45fr 1fr 1fr; gap: 12px }
+.stats strong { display: block; font: 700 36px var(--headline); letter-spacing: -1.4px }
+.stats div:first-child strong { color: var(--lime) }
+.stats span { font-size: 12px; color: #c1cad5 }
+.bars > div { display: grid; grid-template-columns: 94px 1fr 65px; align-items: center; gap: 12px }
+.bars > div > div { background: #2a313b; border-radius: 4px; overflow: hidden }
+.bars > div > div span { background: linear-gradient(to right,#629ade,var(--ice)); display: block; height: 12px }
+.bars > div > span { text-align: right; font-size: 13px; color: var(--ice) }
+.scouting { grid-template-columns: minmax(0, 1fr) }
+.evidence { isolation: isolate }
+.evidence select { padding: 6px 12px; font-size: 13px }
+.evidence .table-wrap { max-height: 460px }
+.evidence th { position: sticky; top: 0; background: #181d24; z-index: 1 }
+.evidence tr:hover { background: #191f27 }
+.evidence td { font-size: 13px }
+.evidence button { color: var(--lime) }
+.evidence button svg { width: 15px }
+.evidence p { padding: 20px }
+.evidence small, .review small { color: var(--muted); display: block; margin-top: 3px; font-size: 12px; line-height: 1.45 }
+.review { width: min(650px, 95%) }
+.review-nav { margin: 14px 0 }
+.review-nav button { height: 34px; min-width: 34px }
+.forecast-box { flex-wrap: wrap; padding: 14px; background: #0b1016; border-radius: 10px }
+.forecast-box > span { color: var(--muted); font-size: 12px }
+.probabilities { display: flex; width: 100%; gap: 8px }
+.probabilities div { flex: 1; padding: 6px; background: #1c2734; border: 1px solid #354960; color: var(--ice); border-radius: 6px; text-align: center }
+.probabilities .leading { background: #24341f; border-color: #506b3d; color: var(--lime) }
+.probabilities strong { margin-left: 5px; font: 650 18px var(--headline) }
+.review p { margin: 0; font-size: 13px }
+.outcome { min-height: 52px; margin-top: 15px; text-align: center }
+.lineups { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; margin-bottom: 14px }
+.lineups h3 { margin: 0 0 6px; font-size: 16px }
+.lineups > div > div { border-top: 1px solid var(--edge); padding: 7px 0; font-size: 13px; font-weight: 550 }
+.lineups span:last-child { text-align: right }
+.lineups small { font-weight: 400; margin-top: 0 }
+@media (max-width: 1000px) {
+  .evidence td, .evidence th { padding: 10px }
+  .scout-panels { grid-template-columns: 1fr 1fr }
+}
+@media (max-width: 800px) {
+  .scout-panels { grid-template-columns: 1fr }
+  .event-heading { flex-direction: column; align-items: start }
+  .filters { grid-template-columns: repeat(2,1fr) }
+  .evidence td:last-child, .evidence th:last-child { position: sticky; right: 0; background: #181d24 }
+  .evidence td, .evidence th { font-size: 12px }
+  .top, [role=tablist] { gap: 12px }
+}
+@media (max-width: 600px) {
+  .top, [role=tablist] { gap: 0 }
+  [role=tab] { gap: 5px; font-size: 12px }
+  .scouting { gap: 14px; padding-top: 18px }
+  .filters { gap: 10px }
+  .profile, .bars { padding: 14px }
+  .stats { grid-template-columns: 1.25fr 1fr 1fr; gap: 8px }
+  .stats strong { font-size: 27px }
+  .stats span { font-size: 11px }
+  .bars > div { grid-template-columns: 82px 1fr 55px; font-size: 13px }
+  .bars p, .profile p, .review-nav a { font-size: 12px }
+  .evidence .panel-heading { flex-wrap: wrap; padding: 10px; height: auto }
+  .evidence select { padding: 6px; font-size: 12px }
+  .lineups { grid-template-columns: 1fr; gap: 12px }
+  .review { padding: 14px }
+  .review h2 { font-size: 19px; padding-right: 24px }
+  .review .close { top: 8px; right: 7px }
+}

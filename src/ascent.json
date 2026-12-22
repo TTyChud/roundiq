@@ -1,0 +1,18 @@
+{
+  "map": "Ascent",
+  "simulated": true,
+  "rounds": [
+    {"credits":800, "team":"Pistol", "utility":300, "route":"A", "entry":14, "firstUtility":"A", "won":false},
+    {"credits":2100, "team":"Save", "utility":400, "route":"B", "entry":31, "firstUtility":"B", "won":false},
+    {"credits":4500, "team":"Full", "utility":600, "route":"A", "entry":12, "firstUtility":"B", "won":true},
+    {"credits":3850, "team":"Full", "utility":500, "weapon":"Vandal", "route":"Mid", "entry":37, "firstUtility":"Mid", "won":true},
+    {"credits":5100, "team":"Full", "utility":500, "route":"A", "entry":11, "firstUtility":"B", "won":false},
+    {"credits":2900, "team":"Light", "utility":400, "route":"B", "entry":28, "firstUtility":"B", "won":true},
+    {"credits":4300, "team":"Full", "utility":400, "route":"A", "entry":15, "firstUtility":"A", "won":false},
+    {"credits":2100, "team":"Light", "utility":300, "route":"A", "entry":21, "firstUtility":"B", "won":true},
+    {"credits":4600, "team":"Full", "utility":500, "route":"A", "entry":13, "firstUtility":"A", "won":true},
+    {"credits":3600, "team":"Full", "utility":600, "route":"B", "entry":30, "firstUtility":"Mid", "won":false},
+    {"credits":2200, "team":"Save", "utility":400, "route":"B", "entry":18, "firstUtility":"B", "won":false},
+    {"credits":4200, "team":"Full", "utility":600, "route":"Mid", "entry":25, "firstUtility":"A", "won":true}
+  ]
+}
